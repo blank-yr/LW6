@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MyWebAPI/MyWebAPI.csproj" />
+  <Project Path="MyWebAPI.Tests/MyWebAPI.Tests.csproj" />
+</Solution>
