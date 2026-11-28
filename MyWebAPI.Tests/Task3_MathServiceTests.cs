@@ -13,7 +13,7 @@ public class Task3_MathServiceTests
     }
 
     [Theory]
-    [InlineData(2, 3, 999)]
+    [InlineData(2, 3, 8)]
     [InlineData(3, 2, 9)]
     [InlineData(5, 1, 5)]
     [InlineData(10, 4, 10000)]
